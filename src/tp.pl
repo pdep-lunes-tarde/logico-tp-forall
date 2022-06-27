@@ -1,1 +1,70 @@
 
+seCreoEn(lisp, 1958).
+seCreoEn(prolog, 1972).
+seCreoEn(smalltalk, 1980).
+seCreoEn(erlang, 1986).
+seCreoEn(haskell, 1990).
+seCreoEn(java, 1995).
+seCreoEn(javascript, 1996).
+seCreoEn(scala, 2004).
+seCreoEn(elm, 2012).
+seCreoEn(wollok, 2015).
+
+influencio(smalltalk, java).
+influencio(smalltalk, scala).
+influencio(smalltalk, javascript).
+influencio(smalltalk, erlang).
+influencio(smalltalk, wollok).
+influencio(haskell, scala).
+influencio(haskell, erlang).
+influencio(haskell, elm).
+influencio(java, scala).
+influencio(java, wollok).
+influencio(scala, wollok).
+influencio(lisp, smalltalk).
+influencio(lisp, haskell).
+influencio(lisp, javascript).
+influencio(lisp, scala).
+influencio(lisp, erlang).
+influencio(prolog, erlang).
+
+paradigma(smalltalk, objetos).
+paradigma(lisp, funcional).
+paradigma(lisp, procedural).
+paradigma(erlang, funcional).
+paradigma(erlang, deActores).
+paradigma(haskell, funcional).
+paradigma(java, objetos).
+paradigma(javascript, objetos).
+paradigma(scala, objetos).
+paradigma(scala, funcional).
+paradigma(prolog, logico).
+paradigma(wollok, objetos).
+paradigma(elm, funcional).
+
+funcionalidad(ordenSuperior, scala).
+funcionalidad(ordenSuperior, erlang).
+funcionalidad(ordenSuperior, haskell).
+funcionalidad(ordenSuperior, lisp).
+funcionalidad(ordenSuperior, elm).
+funcionalidad(inmutabilidad, haskell).
+funcionalidad(inmutabilidad, elm).
+funcionalidad(lazyEvaluation, haskell).
+funcionalidad(patternMatching, haskell).
+funcionalidad(ordenSuperior, prolog).
+funcionalidad(inversibilidad, prolog).
+funcionalidad(patternMatching, prolog).
+funcionalidad(envioDeMensajes, smalltalk).
+funcionalidad(envioDeMensajes, java).
+funcionalidad(anotaciones, java).
+funcionalidad(anotaciones, scala).
+funcionalidad(envioDeMensajes, wollok).
+funcionalidad(envioDeMensajes, erlang).
+funcionalidad(desestructuracion, erlang).
+funcionalidad(desestructuracion, javascript).
+funcionalidad(envioDeMensajes, javascript).
+funcionalidad(envioDeMensajes, scala).
+    
+:- begin_tests(tp2).
+
+:- end_tests(tp2).
