@@ -65,6 +65,6 @@ funcionalidad(desestructuracion, javascript).
 funcionalidad(envioDeMensajes, javascript).
 funcionalidad(envioDeMensajes, scala).
     
-:- begin_tests(tp2).
+:- begin_tests(tp3).
 
-:- end_tests(tp2).
+:- end_tests(tp3).
