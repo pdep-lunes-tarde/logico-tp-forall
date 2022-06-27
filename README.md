@@ -1,4 +1,4 @@
-# TP-2
+# TP-3
 
 ## Tareas
 
@@ -12,52 +12,44 @@
 
 Tener instalado [prolog](https://github.com/pdep-utn/enunciados-miercoles-noche/blob/master/pages/prolog/entorno.md).
 
-## El enunciado: Dragones 8: El cuaderno de Patapez
+## El enunciado: Lenguajes en la historia
 
-Patapez como amante de los drágones desde pequeño fue armando un cuaderno donde ir clasificando drágon por drágon en distintas categorias: Inofensivo, amenazante y peligroso.
-Para clasificarlo calcula un número de peligrosidad dependiendo de ciertos atributos del drágon que esta observando: fuera del nombre (que sirve para identificarlo) las cosas mas interesantes son el **tamaño, el tamaño de las alas, la cantidad de disparos y una potencial habilidad especial.**
+Partimos de una base de conocimientos que ya tiene 4 predicados:
+- `seCreoEn/2`, que relaciona un lenguaje con el año en el que se creó.
+- `influencio/2`, que relaciona dos lenguajes si el primero influenció al segundo.
+- `paradigma/2`, que relaciona cada lenguaje con un paradigma al que pertenece.
+- `funcionalidad/2`, que relaciona una funcionalidad con un lenguaje que la posee.
 
-Cada habilidad especial tiene un puntaje relacionado:
-- escupir acido, 20.
-- levitar, 0.
-- escupir fuego, 30.
-- camuflaje, 25.
-- lanzar hielo, 40.
-- resistencia termica, 30.
+El objetivo del TP es implementar predicados para poder responder a las consultas que se explican a continuación, y hacer tests para verificar que se funcionen bien.
 
-## Peligrosidad
+Lo que queremos saber es:
 
-La **peligrosidad** de un drágon se cálcula como el Tamanio + el poder de la habilidad especial + 3 * la cantidad de disparos.
+1 - Si un lenguaje es **posterior** a otro, que es verdad si se creo en un año mayor.
 
-## Categoria
-Si la peligrosidad es entre 0 y 50 es **inofensivo**.
-Si es entre 51 y 100 es **amenazante**.
-Si es mayor a 100 es **peligroso**.
+2 - Si un lenguaje es **híbrido**, que significa que es de más de un paradigma a la vez.
 
-## puede volar?
-Queremos saber a su vez si un drágon vuela que se cumple si el tamaño de sus alas es mayor a la mitad del tamaño del drágon o si posee la habilidad levitar.
+3 - Si dos lenguajes **comparten** un paradigma (y cuál comparten).
 
-## más peligrosos.
-Un drágon es más peligroso si tiene mayor nivel de peligrosidad.
+4 - Si un lenguaje **creó** un paradigma, que se cumple si para ese paradigma es el más antiguo. Esto debería ser verdad para smalltalk con objetos, lisp con procedural y funcional, prolog con lógico y erlang con actores.
 
-## el más peligroso.
-Queremos saber cual es el drágon más peligroso que se cumple si no existe otro más peligroso que él.
+5 - Si un lenguaje es **icónico**, que es cierto para los que influenciaron al menos un lenguaje, y que además tuvieron gran influencia. Un lenguaje tuvo gran influencia si creó un paradigma o si influenció a todos los lenguajes con los que comparte algún paradigma.
 
-## rivales
-2 drágones son rivales si tienen la misma **categoria** y la misma **habilidad especial**.
+  Por ejemplo:
+  - lisp es icónico porque influenció algunos lenguajes y además fue el primer lenguaje tanto funcional como procedural según nuestra base de conocimientos
+  - haskell es icónico porque a pesar de no ser el primer lenguaje funcional influenció a todos los lenguajes funcionales que le siguieron
+  - prolog es icónico porque influenció algún lenguaje (erlang) y creó un paradigma (lógico)
+  - Por otra parte, erlang **NO** es icónico porque a pesar de haber creado un paradigma (de actores), no influenció a ningún otro lenguaje que tengamos en nuestra base de conocimientos.
 
-## se puede defender 
-Un **drágon** se puede defender de otro si su habilidad  sirven para defenderse contra la del otro:
-- Cuerpo de metal sirve contra escupir acido.
-- Escupir acido no sirve contra el hielo.
-- Resistencia termica sirve contra fuego y hielo.
-- El fuego no sirve contra la resistencia termica ni el metal.
-- El hielo sirve contra el fuego y viceversa.
-- Y el camuflaje sirve contra cualquier otra.
+6 - Si una funcionalidad es **central** de un paradigma, que se cumple si está presente en todos los lenguajes de ese paradigma. Por ejemplo:
+  - envioDeMensajes es central de objetos porque aparece en todos los lenguajes del mismo
+  - pero lazyEvaluation no es central de funcional porque no aparece en elm ni en lisp.
 
-## presas faciles
-Queremos saber finalmente si un **drágon es presa facil** de otro que se cumple si su peligrosidad es menor y a su vez no se puede defender o si no puede volar.
-## Que hacer cuando terminan el TP
+7 - Si una funcionalidad es **exclusiva** de un paradigma, que se cumple si solamente lenguajes de ese paradigma que no sean híbridos poseen esa funcionalidad. Por ejemplo: 
+  - inversibilidad es exclusiva de lógico porque solo está en prolog.
+  - anotaciones no es exclusiva de objetos porque scala, un lenguaje híbrido, la posee.
+  - envioDeMensajes no es exclusiva porque está tanto en objetos como en actores.
+
+8 - Si un lenguaje es puro. Esto es verdad cuando no es híbrido y aparte solo tiene funcionalidades centrales de su paradigma y Haskell, que aunque no cumpla esa regla lo contamos como lenguaje puro. Los otros únicos ejemplos de esto son smalltalk, prolog y wollok.
 
 Cuando terminen, creen un issue etiquetando a sus tutores así les llega una notificación y se corrigen y les dejan feedback ahí.
 ![](https://i.imgur.com/ypeXpBw.gif)
