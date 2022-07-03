@@ -32,7 +32,7 @@ Lo que queremos saber es:
 
 4 - Si un lenguaje **creó** un paradigma, que se cumple si para ese paradigma es el más antiguo. Esto debería ser verdad para smalltalk con objetos, lisp con procedural y funcional, prolog con lógico y erlang con actores.
 
-5 - Si un lenguaje es **icónico**, que es cierto para los que influenciaron al menos un lenguaje, y que además tuvieron gran influencia. Un lenguaje tuvo gran influencia si creó un paradigma o si influenció a todos los lenguajes con los que comparte algún paradigma.
+5 - Si un lenguaje es **icónico**, que es cierto para los que influenciaron al menos un lenguaje, y que además tuvieron gran influencia. Un lenguaje tuvo gran influencia si creó un paradigma o si influenció a todos los lenguajes posteriores con los que comparte algún paradigma.
 
   Por ejemplo:
   - lisp es icónico porque influenció algunos lenguajes y además fue el primer lenguaje tanto funcional como procedural según nuestra base de conocimientos
