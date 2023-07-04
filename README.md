@@ -1,9 +1,5 @@
 # TP-3
 
-## Tareas
-
-- [ ] Aceptar el assignment y clonar el repositorio con el ejercicio
-
 ## Pre-requisitos
 
 Tener instalado [prolog](https://github.com/pdep-utn/enunciados-miercoles-noche/blob/master/pages/prolog/entorno.md).
