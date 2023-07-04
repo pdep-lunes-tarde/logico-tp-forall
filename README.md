@@ -3,10 +3,6 @@
 ## Tareas
 
 - [ ] Aceptar el assignment y clonar el repositorio con el ejercicio
-- [ ] Reemplazar nombre y legajo en el archivo README.md
-
-- **Nombre:**
-- **Legajo:**
 
 ## Pre-requisitos
 
