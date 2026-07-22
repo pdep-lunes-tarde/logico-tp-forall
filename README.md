@@ -1,4 +1,4 @@
-# TP-3
+# TP: Cuantificador existencial (para todo)
 
 ## Pre-requisitos
 
